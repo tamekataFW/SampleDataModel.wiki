@@ -1,4 +1,3 @@
-Welcome to the SampleDataModel wiki!
 #各種サンプル集
 
 ##はじめに
